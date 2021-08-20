@@ -1,1 +1,1 @@
-Welcome to the hello-world wiki!dd
+Welcome to the hello-world wiki!
